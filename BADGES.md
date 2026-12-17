@@ -29,3 +29,13 @@ Badge: Storage Blob Data Contributor
 Door (Scope): Fridge container
 
 Why: Laila needs to add and manage food in the fridge. This badge gives her access only to the fridge.
+
+# 4. Laila - Pet Sitter (Update)
+
+Job: Pet Sitter
+
+Badge: Storage Blob Data Contributor
+
+Door (Scope): Fridge and desserts containers
+
+Why: Laila needs to feed and care for the hotel pets. Storage Blob Data Contributor allows her to upload, download, and manage blobs inside the fridge and desserts containers without accessing the whole storage account.
