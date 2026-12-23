@@ -39,3 +39,9 @@ Badge: Storage Blob Data Contributor
 Door (Scope): Fridge and desserts containers
 
 Why: Laila needs to feed and care for the hotel pets. Storage Blob Data Contributor allows her to upload, download, and manage blobs inside the fridge and desserts containers without accessing the whole storage account.
+
+# 5. Inspector
+Job: Food Inspector 
+Badge: Reader
+Door (Scoop): Storage Room
+
